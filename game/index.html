@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern of the Last Keeper — a point and click game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="scene" width="960" height="600" aria-label="Game scene"></canvas>
+  <div id="dialogue"><span id="speaker">NARA</span><span id="line">The storm took the light. If the lamp stays dark tonight, no ship finds the shore.</span></div>
+  <div id="inventory"><span id="inv-label">Satchel</span><div id="slots"></div><span id="hint">Click to walk &middot; click a glowing spot to use it &middot; Tab cycles spots &middot; 1&ndash;3 picks an item</span></div>
+  <div id="roombar"></div>
+  <div id="win" hidden>
+    <div id="win-card">
+      <h1>The light is back.</h1>
+      <p id="win-text">Nara strikes the flint. The lamp catches, the beam sweeps the black sea, and far below, a ship's horn answers.</p>
+      <p id="win-stats"></p>
+      <button id="again">Play again</button>
+    </div>
+  </div>
+</div>
+<script src="js/config.js"></script>
+<script src="js/state.js"></script>
+<script src="js/world.js"></script>
+<script src="js/render.js"></script>
+<script src="js/input.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
